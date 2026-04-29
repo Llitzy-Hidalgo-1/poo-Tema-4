@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.litzysystems.animalpolimorfismo.controller.CatController">
+   <children>
+      <Label layoutX="218.0" layoutY="14.0" text="Cat">
+         <font>
+            <Font size="58.0" />
+         </font></Label>
+      <Label fx:id="lblColor" layoutX="104.0" layoutY="129.0" text="Color" />
+      <Label fx:id="lblAge" layoutX="104.0" layoutY="216.0" text="Age" />
+      <Label fx:id="lblSound" layoutX="104.0" layoutY="296.0" text="Sound" />
+      <Button layoutX="392.0" layoutY="188.0" mnemonicParsing="false" onAction="#onGoback" text="Go back" />
+   </children>
+</AnchorPane>

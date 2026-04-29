@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.litzysystems.personapoli.controller.MasterController">
+   <children>
+      <Button layoutX="261.0" layoutY="314.0" mnemonicParsing="false" onAction="#onGoback" text="Goback" />
+      <Label fx:id="lblName" layoutX="56.0" layoutY="108.0" text="Name" />
+      <Label fx:id="lblAge" layoutX="56.0" layoutY="155.0" text="Age" />
+      <Label fx:id="lblWork" layoutX="56.0" layoutY="207.0" text="Work" />
+      <Label fx:id="lblNationality" layoutX="55.0" layoutY="265.0" text="Nationality" />
+      <Label layoutX="219.0" layoutY="14.0" text="Master">
+         <font>
+            <Font size="40.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

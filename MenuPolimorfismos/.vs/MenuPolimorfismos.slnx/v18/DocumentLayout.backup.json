@@ -1,0 +1,384 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\llitz\\.vscode\\extensions\\redhat.vscode-xml-0.29.2-win32-x64\\.vsixmanifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\intrumentosmusicales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|solutionrelative:intrumentosmusicales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|solutionrelative:menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\costodeenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|solutionrelative:costodeenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\sonidosdeanimales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|solutionrelative:sonidosdeanimales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\figurasgeometricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|solutionrelative:figurasgeometricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCA93001-FD4D-4C7A-A2BD-BE7A19F41A04}|MenuPolimorfismos.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\guitarra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:guitarra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\intrumentosmusicales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:intrumentosmusicales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\instrumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:instrumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\costodeenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:costodeenvio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\avion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:avion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\transporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:transporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\sonidosdeanimales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:sonidosdeanimales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\perro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:perro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\cuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:cuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\figurasgeometricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:figurasgeometricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\gerente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:gerente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|c:\\users\\llitz\\source\\repos\\menupolimorfismos\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6386A4-5898-4AC4-2EA7-95673B015830}|MenuPolimorfismos.csproj|solutionrelative:empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Menu.cs",
+              "RelativeDocumentMoniker": "Menu.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Menu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Menu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:05:00.207Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".vsixmanifest",
+              "DocumentMoniker": "C:\\Users\\llitz\\.vscode\\extensions\\redhat.vscode-xml-0.29.2-win32-x64\\.vsixmanifest",
+              "RelativeDocumentMoniker": "..\\..\\..\\.vscode\\extensions\\redhat.vscode-xml-0.29.2-win32-x64\\.vsixmanifest",
+              "ToolTip": "C:\\Users\\llitz\\.vscode\\extensions\\redhat.vscode-xml-0.29.2-win32-x64\\.vsixmanifest",
+              "RelativeToolTip": "..\\..\\..\\.vscode\\extensions\\redhat.vscode-xml-0.29.2-win32-x64\\.vsixmanifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2026-04-29T01:32:02.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Guitarra.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Guitarra.cs",
+              "RelativeDocumentMoniker": "Guitarra.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Guitarra.cs",
+              "RelativeToolTip": "Guitarra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:10:02.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Menu.cs",
+              "RelativeDocumentMoniker": "Menu.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Menu.cs",
+              "RelativeToolTip": "Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:05:30.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:02:58.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IntrumentosMusicales.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\IntrumentosMusicales.cs",
+              "RelativeDocumentMoniker": "IntrumentosMusicales.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\IntrumentosMusicales.cs [Dise\u00F1o]",
+              "RelativeToolTip": "IntrumentosMusicales.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:11:50.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IntrumentosMusicales.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\IntrumentosMusicales.cs",
+              "RelativeDocumentMoniker": "IntrumentosMusicales.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\IntrumentosMusicales.cs",
+              "RelativeToolTip": "IntrumentosMusicales.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:13:17.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Instrumento.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Instrumento.cs",
+              "RelativeDocumentMoniker": "Instrumento.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Instrumento.cs",
+              "RelativeToolTip": "Instrumento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:09:05.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CostoDeEnvio.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\CostoDeEnvio.cs",
+              "RelativeDocumentMoniker": "CostoDeEnvio.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\CostoDeEnvio.cs",
+              "RelativeToolTip": "CostoDeEnvio.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBUAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:04:03.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Avion.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Avion.cs",
+              "RelativeDocumentMoniker": "Avion.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Avion.cs",
+              "RelativeToolTip": "Avion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:58:30.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Transporte.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Transporte.cs",
+              "RelativeDocumentMoniker": "Transporte.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Transporte.cs",
+              "RelativeToolTip": "Transporte.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:57:24.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CostoDeEnvio.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\CostoDeEnvio.cs",
+              "RelativeDocumentMoniker": "CostoDeEnvio.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\CostoDeEnvio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CostoDeEnvio.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:00:02.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SonidosDeAnimales.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\SonidosDeAnimales.cs",
+              "RelativeDocumentMoniker": "SonidosDeAnimales.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\SonidosDeAnimales.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SonidosDeAnimales.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:44:17.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Animal.cs",
+              "RelativeDocumentMoniker": "Animal.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Animal.cs",
+              "RelativeToolTip": "Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:32:29.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SonidosDeAnimales.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\SonidosDeAnimales.cs",
+              "RelativeDocumentMoniker": "SonidosDeAnimales.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\SonidosDeAnimales.cs",
+              "RelativeToolTip": "SonidosDeAnimales.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:51:54.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Perro.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Perro.cs",
+              "RelativeDocumentMoniker": "Perro.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Perro.cs",
+              "RelativeToolTip": "Perro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:33:42.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FigurasGeometricas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\FigurasGeometricas.cs",
+              "RelativeDocumentMoniker": "FigurasGeometricas.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\FigurasGeometricas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FigurasGeometricas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:15:56.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Cuadrado.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Cuadrado.cs",
+              "RelativeDocumentMoniker": "Cuadrado.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Cuadrado.cs",
+              "RelativeToolTip": "Cuadrado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:10:21.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Figura.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Figura.cs",
+              "RelativeDocumentMoniker": "Figura.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Figura.cs",
+              "RelativeToolTip": "Figura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:09:07.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FigurasGeometricas.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\FigurasGeometricas.cs",
+              "RelativeDocumentMoniker": "FigurasGeometricas.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\FigurasGeometricas.cs",
+              "RelativeToolTip": "FigurasGeometricas.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:21:17.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Gerente.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Gerente.cs",
+              "RelativeDocumentMoniker": "Gerente.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Gerente.cs",
+              "RelativeToolTip": "Gerente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T19:58:27.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Empleado.cs",
+              "RelativeDocumentMoniker": "Empleado.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Empleado.cs",
+              "RelativeToolTip": "Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T19:57:43.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\llitz\\source\\repos\\MenuPolimorfismos\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T19:53:32.117Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
